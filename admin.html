@@ -1,0 +1,85 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pentair Admin Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Admin Rebate Management</h1>
+        <nav>
+            <a href="index.html">Overview</a> | 
+            <a href="registration.html">Register</a> | 
+            <a href="submission.html">Submit Rebate</a> | 
+            <a href="admin.html">Admin Portal</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Submitted Claims</h2>
+            <table id="adminTable">
+                <thead>
+                    <tr>
+                        <th>Submitter Name</th>
+                        <th>Member/Non-Member</th>
+                        <th>Date Submitted</th>
+                        <th>Rebate Amount</th>
+                        <th>Scanned Doc</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Sample data -->
+                    <tr data-id="1">
+                        <td>Joe's Pools</td>
+                        <td>Member</td>
+                        <td>2025-08-25</td>
+                        <td>$50</td>
+                        <td><a href="/files/Invoice.pdf" target="_blank">View Doc</a></td>
+                        <td>Pending</td>
+                        <td>
+                            <button onclick="approveClaim(1)">Approve</button>
+                            <button onclick="rejectClaim(1)">Reject</button>
+                        </td>
+                    </tr>
+                    <tr data-id="2">
+                        <td>Pool Pros Inc</td>
+                        <td>Non-Member</td>
+                        <td>2025-08-26</td>
+                        <td>$100</td>
+                        <td><a href="/files/Delivery_Ticket.pdf" target="_blank">View Doc</a></td>
+                        <td>Pending</td>
+                        <td>
+                            <button onclick="approveClaim(2)">Approve</button>
+                            <button onclick="rejectClaim(2)">Reject</button>
+                        </td>
+                    </tr>
+                    <tr data-id="3">
+                        <td>Aqua Masters</td>
+                        <td>Member</td>
+                        <td>2025-08-27</td>
+                        <td>$20</td>
+                        <td><a href="/files/Ship_Ticket.pdf" target="_blank">View Doc</a></td>
+                        <td>Pending</td>
+                        <td>
+                            <button onclick="approveClaim(3)">Approve</button>
+                            <button onclick="rejectClaim(3)">Reject</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h2>Metrics & Reporting</h2>
+            <ul>
+                <li>Average Cart Size: $500</li>
+                <li>Pentair Proportion in Carts: 40% (vs Distributor Avg 30%)</li>
+                <li>Total Rebates Processed: 150</li>
+            </ul>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
